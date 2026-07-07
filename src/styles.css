@@ -1,0 +1,81 @@
+:root {
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #111111;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+.opening {
+  width: 100%;
+  min-height: 390vh;
+  background: #ffffff;
+}
+
+.stage {
+  position: sticky;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100vh;
+  min-height: 100svh;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.jiaxuanLogo {
+  --logo-width: min(485px, 68vw);
+
+  grid-area: 1 / 1;
+}
+
+.jiaxuanLogo {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: var(--logo-width);
+  height: auto;
+  will-change: opacity, transform;
+}
+
+.videoMatte {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+.stageVideo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
